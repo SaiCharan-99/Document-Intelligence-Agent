@@ -24,10 +24,10 @@ This is an AI-powered document assistant that allows users to upload PDF documen
 ## Screenshots
 
 ### Home Interface
-![Home Interface](assets/home.png)
+![Home Interface](assets/homepage.png)
 
 ### Chat Interface
-![Chat Interface](assets/chat.png)
+![Chat Interface](assets/chatpage.png)
 
 ## Tech Stack
 
