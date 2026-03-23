@@ -68,7 +68,7 @@ function App() {
       <div className="max-w-3xl mx-auto px-6 py-12">
         <header className="text-center mb-16">
           <h1 className="text-4xl font-light tracking-wide mb-3">
-            Document Agent
+            Doc Bot🤖
           </h1>
           <p className="text-gray-400 text-lg font-light">
             Upload a document and ask questions from it
